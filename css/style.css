@@ -1,0 +1,23 @@
+.center {
+    justify-content: center;
+}
+
+.border{
+    border:2px solid black;
+}
+
+/* Ajoutez ce style dans votre fichier CSS */
+#orderTable td {
+    /* Permet au contenu de s'étendre sur plusieurs lignes */
+    white-space: normal; 
+    /* Définit une largeur minimale pour assurer un affichage minimal */
+    min-width: 100px; 
+}
+
+/* Pour la colonne d'action, qui doit rester compacte */
+#orderTable th:last-child, 
+#orderTable td:last-child {
+    white-space: nowrap; /* Force la colonne d'action à rester sur une ligne */
+    width: 120px;       /* Largeur fixe pour les boutons */
+}
+
